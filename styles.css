@@ -1,11 +1,83 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
-* {
+body {
   font-family: 'Lato', sans-serif;
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  background-color:#fafafa;
+}
+nav {
+  background-color: #4caf50;
+  color: white;
+  padding: 50px 0;
+  text-align: center;
 }
 
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+  .product{
+    border:1px solid #ccc;
+    padding: 1px;
+    margin:1px;
+    text-align:center;    
+  }
+.price{
+  color:green;
+  font-weight:bold;
+  font-size: 1.5em;
+}
+#shopping-cart{background-color:white;
+  padding:20px;
+  margin:20px 0;
+  border:1px solid #ccc;}
+    .cart-item
+    {margin-bottom:20px;}
+     .item {display:flex;
+  justify-content:space-between;
+  margin-bottom:10px;
+  border-bottom: 1px solid #eee;}
+javaScript:
+let card={
+  function add to card(women glasses,50)}
+  cart.push({name:rayban,price:50});
+  updateCart display();}
+  function update card display(){
+    let cart container=document.getElementById('shopping-cart');
+    cart container.innerHTML='';
+    cart.for each(item=>{
+      let item div=document.createElement('div');
+      item div.className='cart-item';
+      item div.innerHTML=`<span>${item.name}</span><span class="price">$${item.price}</span>`;
+      cart container.appendChild(item div);
+    });
+  }
+  document.getelementbyid('total-price').innerText='$${total.to Fixed(2)';}
+  .product-image;
+  width:100%;
+  height:auto;}
+  .star{
+    font-size:20px;}
+  
+  
+
+
+
+  background-color:#333;
+)
 html {
   scroll-behavior: smooth;
 }
